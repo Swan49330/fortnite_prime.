@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fortnite Prime</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="assets/logo-ftn.svg" alt="Logo FTN" class="logo">
+      <h1>Fortnite Prime</h1>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Bienvenue sur Fortnite Prime</h2>
+        <p>Découvrez l’univers Fortnite avec style et énergie !</p>
+        <a href="#contact" class="cta">Découvrir</a>
+      </div>
+    </section>
+    <section id="contact" class="container contact">
+      <h3>Contact</h3>
+      <p>Envoyez un message via le formulaire ci-dessous (simulation côté client).</p>
+      <form id="contactForm" class="contact-form">
+        <label>
+          Nom
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit">Envoyer</button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2025 Fortnite Prime — Fait avec ❤</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
